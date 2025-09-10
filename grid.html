@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Web Design - Flexbox & Grid</title>
+    <style>
+     
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family:'Times New Roman', Times, serif;
+            line-height: 1.6;
+            font-size: large;
+            background-image:url('resto.jpg') ;
+            background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+            
+        }
+
+        
+        header {
+            background:  #4b0404;
+            color: rgb(239, 229, 231);
+            padding: 10px 20px;
+            display: flex;
+            font-style: oblique;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        header nav a {
+            color: rgb(255, 255, 255);
+            text-decoration:solid;
+            margin: 0 10px;
+        }
+
+
+        .container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            padding: 20px;
+        }
+
+        .card {
+            background:  #a4410b;
+            padding: 20px;
+            border-radius: 8px;
+            text-align: center;
+            font-weight: bolder;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        section {
+        max-width: 900px;
+        margin: 2rem auto;
+        padding: 1.5rem;
+        color: bisque;
+        font-weight: bold;
+        font-style: oblique;
+       }
+      
+   
+        footer {
+            background:  #4b0404;ed90b4;
+            color: rgb(240, 235, 235);
+            text-align: center;
+            padding: 10px;
+            position: fixed;
+            width:100%;
+bottom: 0;
+ left: 0;
+ 
+ height:50px;
+        }
+
+        @media (max-width: 600px) {
+            header {
+        
+                flex-direction: column;
+                text-align: center;
+            }
+            header nav {
+                margin-top: 10px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+  
+    <header>
+        <h1>Your Kitchen🍕</h1>
+        <nav>
+            <input type="text" id="search-input" placeholder="Search">
+    <button id="search-btn">Search</button>
+            <a href="#">Home</a>
+            <a href="#">Services</a>
+            <a href="#">Contact</a>
+        </nav>
+    </header>
+
+<div class="container">
+        <div class="card">📱userfriendly App</div>
+        <div class="card">🥑🍃🥦 Organic food</div>
+        <div class="card">🏠 24hr home delevery</div>
+        <div class="card">🍴🍜 fast delevery</div>
+        <div class="card">😷super hygine  </div>
+        <div class="card">🧑‍🍳experienced cook</div>
+        <div class="card">😊 customer Friendly</div>
+         <div class="card"> 🍔🍲🍰🍴50 and more styles</div>
+    </div>
+   <section id="line">
+    <h2>Your kitchen,Our Responsiblity....</h2>
+    
+</section>
+  
+       
+
+    <footer>
+        <p>@ Your Kitchen | Your joy our resposiblity</p>
+    </footer>
+
+</body>
+</html>
